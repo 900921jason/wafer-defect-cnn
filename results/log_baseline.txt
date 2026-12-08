@@ -1,0 +1,36 @@
+ep  1 loss 0.8529 val macro-F1 0.4158 (85s)
+ep  2 loss 0.2828 val macro-F1 0.5560 (85s)
+ep  3 loss 0.1671 val macro-F1 0.5617 (85s)
+ep  4 loss 0.1276 val macro-F1 0.7163 (89s)
+ep  5 loss 0.0998 val macro-F1 0.8876 (89s)
+ep  6 loss 0.0777 val macro-F1 0.8329 (93s)
+ep  7 loss 0.0645 val macro-F1 0.7794 (88s)
+ep  8 loss 0.0544 val macro-F1 0.8745 (92s)
+ep  9 loss 0.0406 val macro-F1 0.9068 (90s)
+ep 10 loss 0.0369 val macro-F1 0.9260 (91s)
+ep 11 loss 0.0267 val macro-F1 0.9094 (95s)
+ep 12 loss 0.0230 val macro-F1 0.9158 (95s)
+ep 13 loss 0.0171 val macro-F1 0.9172 (106s)
+ep 14 loss 0.0108 val macro-F1 0.9404 (97s)
+ep 15 loss 0.0063 val macro-F1 0.9585 (101s)
+ep 16 loss 0.0045 val macro-F1 0.9570 (95s)
+ep 17 loss 0.0031 val macro-F1 0.9572 (102s)
+ep 18 loss 0.0023 val macro-F1 0.9585 (97s)
+ep 19 loss 0.0018 val macro-F1 0.9548 (99s)
+ep 20 loss 0.0017 val macro-F1 0.9580 (97s)
+              precision    recall  f1-score   support
+
+      Center     0.4747    0.6418    0.5457       832
+       Donut     0.6387    0.5205    0.5736       146
+    Edge-Loc     0.3446    0.6411    0.4483      2772
+   Edge-Ring     0.8004    0.7016    0.7478      1126
+         Loc     0.6182    0.4572    0.5256      1973
+   Near-full     0.9082    0.9368    0.9223        95
+      Random     0.7748    0.6693    0.7182       257
+     Scratch     0.4096    0.4416    0.4250       693
+        none     0.9787    0.9608    0.9697    110701
+
+    accuracy                         0.9361    118595
+   macro avg     0.6609    0.6634    0.6529    118595
+weighted avg     0.9484    0.9361    0.9408    118595
+

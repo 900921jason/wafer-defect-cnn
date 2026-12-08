@@ -1,0 +1,98 @@
+{
+  "strategies": {
+    "baseline": {
+      "macro_f1": 0.6529023953065592,
+      "accuracy": 0.9360596989755049,
+      "recall": {
+        "Center": 0.6418269230769231,
+        "Donut": 0.5205479452054794,
+        "Edge-Loc": 0.6410533910533911,
+        "Edge-Ring": 0.7015985790408525,
+        "Loc": 0.45717181956411557,
+        "Near-full": 0.9368421052631579,
+        "Random": 0.669260700389105,
+        "Scratch": 0.44155844155844154,
+        "none": 0.9608404621457801
+      }
+    },
+    "weighted": {
+      "macro_f1": 0.7393333294305506,
+      "accuracy": 0.9607824950461655,
+      "recall": {
+        "Center": 0.6899038461538461,
+        "Donut": 0.6643835616438356,
+        "Edge-Loc": 0.7485569985569985,
+        "Edge-Ring": 0.783303730017762,
+        "Loc": 0.6117587430309174,
+        "Near-full": 0.968421052631579,
+        "Random": 0.754863813229572,
+        "Scratch": 0.6926406926406926,
+        "none": 0.9786993794094001
+      }
+    },
+    "balanced": {
+      "macro_f1": 0.7205578287682726,
+      "accuracy": 0.9471141279143303,
+      "recall": {
+        "Center": 0.7620192307692307,
+        "Donut": 0.7465753424657534,
+        "Edge-Loc": 0.8253968253968254,
+        "Edge-Ring": 0.7673179396092362,
+        "Loc": 0.6842372022301064,
+        "Near-full": 0.9789473684210527,
+        "Random": 0.7821011673151751,
+        "Scratch": 0.6998556998556998,
+        "none": 0.9602352282273873
+      }
+    }
+  },
+  "triage": [
+    {
+      "threshold": 0.0,
+      "auto_share": 1.0,
+      "auto_accuracy": 0.9607824950461655,
+      "missed_defects_share": 0.1758297441094502
+    },
+    {
+      "threshold": 0.5,
+      "auto_share": 0.990935536911337,
+      "auto_accuracy": 0.9653675970047652,
+      "missed_defects_share": 0.1621484671902711
+    },
+    {
+      "threshold": 0.7,
+      "auto_share": 0.9617943420886209,
+      "auto_accuracy": 0.9771707111796886,
+      "missed_defects_share": 0.12262477831264251
+    },
+    {
+      "threshold": 0.8,
+      "auto_share": 0.9423331506387285,
+      "auto_accuracy": 0.9825691685457604,
+      "missed_defects_share": 0.10121611350392704
+    },
+    {
+      "threshold": 0.9,
+      "auto_share": 0.9085374594207176,
+      "auto_accuracy": 0.9887051267772952,
+      "missed_defects_share": 0.0708132759057512
+    },
+    {
+      "threshold": 0.95,
+      "auto_share": 0.8680888738985624,
+      "auto_accuracy": 0.9926469874017737,
+      "missed_defects_share": 0.048897897137066125
+    },
+    {
+      "threshold": 0.99,
+      "auto_share": 0.6807538260466293,
+      "auto_accuracy": 0.9974112517650556,
+      "missed_defects_share": 0.016721560678996706
+    }
+  ],
+  "defect_detection": {
+    "defect_recall": 0.8241702558905498,
+    "false_alarm_rate": 0.021300620590599905,
+    "defect_pattern_accuracy_on_defects": 0.7095262224474285
+  }
+}
