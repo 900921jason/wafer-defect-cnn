@@ -6,7 +6,7 @@ problems that matter in a fab: **extreme class imbalance**, **explainability**
 (Grad-CAM) and **what the model is worth on a production line** (confidence-based triage).
 
 All numbers below are on the dataset's **official test split (118,595 wafers)**, never
-seen in training or model selection.
+seen in training. (Picking the weighted model as "best" did use it, see Method.)
 
 ## Results
 
@@ -76,8 +76,10 @@ assume 10,000 wafer maps/day and 20 s of engineer time per map review.
 * **Model** (`src/model.py`): 4 blocks of two 3×3 convs (32-64-128-128 channels, BatchNorm, ReLU),
   max-pooling between blocks, global average pooling, dropout 0.3, linear head; 0.58 M parameters.
 * **Training** (`src/train.py`): AdamW (lr 2e-3, wd 1e-4) with one-cycle schedule, batch 256,
-  20 epochs; the final model is evaluated (validation is only monitored, so the test split
-  never influences any choice). Class weights ∝ 1/√frequency (inverse
+  20 epochs; the last epoch is evaluated, so the test split never influences training.
+  It did influence the comparison: validation macro-F1 ranks the *baseline* first (0.958, vs 0.951
+  balanced and 0.933 weighted), and only the test split shows weighted is better. 0.739 is therefore
+  slightly optimistic; a lot-separated validation split would be needed to choose fairly. One seed each. Class weights ∝ 1/√frequency (inverse
   frequency over-corrects at a 1:1000 ratio). Augmentation: random 90° rotations and flips,
   which are label-preserving for wafer maps.
 * **Hardware**: Apple M1 (MPS), ~2 min/epoch.
