@@ -19,7 +19,7 @@ from model import Net  # noqa: E402
 
 p = argparse.ArgumentParser()
 p.add_argument("--strategy", choices=["baseline", "weighted", "balanced"], default="balanced")
-p.add_argument("--epochs", type=int, default=15)
+p.add_argument("--epochs", type=int, default=20)
 p.add_argument("--batch", type=int, default=256)
 p.add_argument("--lr", type=float, default=2e-3)
 p.add_argument("--seed", type=int, default=0)
